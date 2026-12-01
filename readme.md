@@ -8,7 +8,7 @@
 5. Tuangkan kopi dari gelas kedua ke gelas bekas teh.
 6. Tuangkan teh dari gelas kosong ke gelas bekas kopi.
 7. Selesai
-
+---
 ## Algoritma menentukan bilangan ganjil atau genap
 ### Algoritma Deskriptif
 1. Mulai
@@ -23,8 +23,8 @@ flowchart LR
 A@{shape: sm-circ, label : Start}
 B@{shape: lean-r, label: X}
 C@{shape: diamond, label: X%2==0}
-D@{shape: rect, label: Bilangan genap}
-E@{shape: rect, label: Bilangan ganjil}
+D@{shape: lean-r, label: Bilangan genap}
+E@{shape: lean-r, label: Bilangan ganjil}
 F@{shape: framed-circle, label stop}
 
 A--->B--->C
@@ -33,7 +33,7 @@ C-- no -->E
 D--->F
 E--->F
 ```
-
+---
 ## Algoritma Menghitung luas dan keliling lingkaran
 1. Mulai
 2. Masukkan jari-jari lingkaran.
