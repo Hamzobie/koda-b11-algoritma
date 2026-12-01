@@ -22,7 +22,7 @@
 flowchart LR
 A@{shape: sm-circ, label : Start}
 B@{shape: lean-r, label: X}
-C@{shape: diamond, label: X/2==0}
+C@{shape: diamond, label: X%2==0}
 D@{shape: rect, label: Bilangan genap}
 E@{shape: rect, label: Bilangan ganjil}
 F@{shape: framed-circle, label stop}
