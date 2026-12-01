@@ -38,11 +38,34 @@ E--->F
 ### Algoritma Deskriptif
 1. Mulai
 2. Masukkan jari-jari lingkaran.
-3. Apabila jari-jari modulus 7 hasilnya 0, maka nilai phi adalah 22/7 didalam rumus
-4. Apabila tidak, maka nilai phi adalah 3,14 didalam rumus
+3. Apabila jari-jari modulus 7 hasilnya 0, maka nilai phi di dalam rumus adalah 22/7 
+4. Apabila tidak, maka nilai phi di dalam rumus adalah 3,14 
 4. Hitung luas lingkaran dengan rumus phi dikali jari-jari kuadrat.
 6. Tampilkan hasil luas lingkaran
 5. Hitung keliling lingkaran dengan rumus 2 dikali phi dikali jari-jari.
 7. Tampilkan hasil keliling lingkaran
 8. Selesai
 ### Algoritma Flowchart
+```mermaid
+flowchart TB
+s@{shape: sm-circ, label: Start}
+r@{shape: lean-r, label: r}
+j@{shape: diamond, label: r % 7 == 0}
+t@{shape: rectangle, label : phi = 22/7 }
+f@{shape: rectangle, label: phi = 3.14}
+hl@{shape: rectangle, label: luas = phi * r * r}
+hk@{shape: rectangle, label: keliling = 2 * phi * r}
+l@{shape: lean-r, label: luas}
+k@{shape: lean-r, label: keliling}
+st@{shape: framed-circle, label: Stop}
+
+s--->r--->j
+j-- yes -->t
+j-- no -->f
+t--->hl 
+t--->hk
+f--->hl
+f--->hk
+hl--->l--->st
+hk--->k--->st
+```
