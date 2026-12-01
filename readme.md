@@ -13,9 +13,9 @@
 ### Algoritma Deskriptif
 1. Mulai
 2. Tentukan bilangan yang akan diperiksa.
-3. Bagi bilangan tersebut dengan 2.
-4. Jika hasil bagi adalah bilangan bulat, maka bilangan tersebut adalah genap.
-5. Jika hasil bagi adalah bilangan desimal, maka bilangan tersebut adalah ganjil.
+3. Hitung modulus bilangan tersebut dengan 2.
+4. Jika hasil modulus adalah 0, maka bilangan tersebut adalah genap.
+5. Jika bukan, maka bilangan tersebut adalah ganjil.
 6. Selesai
 ### Algoritma Flowchart
 ```mermaid
@@ -35,12 +35,14 @@ E--->F
 ```
 ---
 ## Algoritma Menghitung luas dan keliling lingkaran
+### Algoritma Deskriptif
 1. Mulai
 2. Masukkan jari-jari lingkaran.
 3. Apabila jari-jari modulus 7 hasilnya 0, maka nilai phi adalah 22/7 didalam rumus
-4. Apabila jari-jari tidak habis dibagi 7, maka nilai phi adalah 3,14 didalam rumus
+4. Apabila tidak, maka nilai phi adalah 3,14 didalam rumus
 4. Hitung luas lingkaran dengan rumus phi dikali jari-jari kuadrat.
 6. Tampilkan hasil luas lingkaran
 5. Hitung keliling lingkaran dengan rumus 2 dikali phi dikali jari-jari.
 7. Tampilkan hasil keliling lingkaran
 8. Selesai
+### Algoritma Flowchart
