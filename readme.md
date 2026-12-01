@@ -41,8 +41,8 @@ E--->F
 3. Apabila jari-jari modulus 7 hasilnya 0, maka nilai phi di dalam rumus adalah 22/7 
 4. Apabila tidak, maka nilai phi di dalam rumus adalah 3,14 
 4. Hitung luas lingkaran dengan rumus phi dikali jari-jari kuadrat.
-6. Tampilkan hasil luas lingkaran
 5. Hitung keliling lingkaran dengan rumus 2 dikali phi dikali jari-jari.
+6. Tampilkan hasil luas lingkaran
 7. Tampilkan hasil keliling lingkaran
 8. Selesai
 ### Algoritma Flowchart
