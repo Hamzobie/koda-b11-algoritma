@@ -16,3 +16,12 @@
 4. Jika hasil bagi adalah bilangan bulat, maka bilangan tersebut adalah genap.
 5. Jika hasil bagi adalah bilangan desimal, maka bilangan tersebut adalah ganjil.
 6. Selesai
+
+## Algoritma Menghitung luas dan keliling lingkaran
+1. Mulai
+2. Masukkan jari-jari lingkaran.
+3. Hitung luas lingkaran dengan rumus 3.14 dikali jari-jari kuadrat.
+4. Hitung keliling lingkaran dengan rumus 2 dikali 3.14 dikali jari-jari.
+5. Tampilkan hasil luas lingkaran
+6. Tampilkan hasil keliling lingkaran
+7. Selesai
