@@ -33,6 +33,23 @@ C-- no -->E
 D--->F
 E--->F
 ```
+### Algoritma Pseudocode
+```
+DECLARE bilangan : INTEGER
+DECLARE modulus : INTEGER
+DECLARE jenisBilangan : STRING
+INPUT bilangan
+
+modulus <- bilangan MOD 2
+IF modulus = 0 THEN
+    jenisBilangan <- "Bilangan Genap"
+ELSE
+    jenisBilangan <- "Bilangan Ganjil"
+ENDIF
+
+OUTPUT jenisBilangan
+
+```
 ---
 ## Algoritma Menghitung luas dan keliling lingkaran
 ### Algoritma Deskriptif
