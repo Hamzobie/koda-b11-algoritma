@@ -51,21 +51,18 @@ flowchart TB
 s@{shape: sm-circ, label: Start}
 r@{shape: lean-r, label: r}
 j@{shape: diamond, label: r % 7 == 0}
-t@{shape: rectangle, label : phi = 22/7 }
-f@{shape: rectangle, label: phi = 3.14}
-hl@{shape: rectangle, label: luas = phi * r * r}
-hk@{shape: rectangle, label: keliling = 2 * phi * r}
-l@{shape: lean-r, label: luas}
-k@{shape: lean-r, label: keliling}
+hlt@{shape: rectangle, label: luas = 22/7 * r * r}
+hkt@{shape: rectangle, label: keliling = 2 * 22/7 * r}
+hlf@{shape: rectangle, label: luas = 3.14 * r * r}
+hkf@{shape: rectangle, label: keliling = 2 * 3.14 * r}
+lt@{shape: lean-r, label: luas}
+kt@{shape: lean-r, label: keliling}
+lf@{shape: lean-r, label: luas}
+kf@{shape: lean-r, label: keliling}
 st@{shape: framed-circle, label: Stop}
 
 s--->r--->j
-j-- yes -->t
-j-- no -->f
-t--->hl 
-t--->hk
-f--->hl
-f--->hk
-hl--->l--->st
-hk--->k--->st
+j-- yes -->hlt--->hkt--->lt--->kt--->st
+j-- no -->hlf--->hkf--->lf--->kf--->st
+
 ```
