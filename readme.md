@@ -10,12 +10,29 @@
 7. Selesai
 
 ## Algoritma menentukan bilangan ganjil atau genap
+### Algoritma Deskriptif
 1. Mulai
 2. Tentukan bilangan yang akan diperiksa.
 3. Bagi bilangan tersebut dengan 2.
 4. Jika hasil bagi adalah bilangan bulat, maka bilangan tersebut adalah genap.
 5. Jika hasil bagi adalah bilangan desimal, maka bilangan tersebut adalah ganjil.
 6. Selesai
+### Algoritma Flowchart
+```mermaid
+flowchart LR
+A@{shape: sm-circ, label : Start}
+B@{shape: lean-r, label: X}
+C@{shape: diamond, label: X/2==0}
+D@{shape: rect, label: Bilangan genap}
+E@{shape: rect, label: Bilangan ganjil}
+F@{shape: framed-circle, label stop}
+
+A--->B--->C
+C-- yes -->D
+C-- no -->E
+D--->F
+E--->F
+```
 
 ## Algoritma Menghitung luas dan keliling lingkaran
 1. Mulai
@@ -23,7 +40,7 @@
 3. Apabila jari-jari modulus 7 hasilnya 0, maka nilai phi adalah 22/7 didalam rumus
 4. Apabila jari-jari tidak habis dibagi 7, maka nilai phi adalah 3,14 didalam rumus
 4. Hitung luas lingkaran dengan rumus phi dikali jari-jari kuadrat.
-5. Hitung keliling lingkaran dengan rumus 2 dikali phi dikali jari-jari.
 6. Tampilkan hasil luas lingkaran
+5. Hitung keliling lingkaran dengan rumus 2 dikali phi dikali jari-jari.
 7. Tampilkan hasil keliling lingkaran
 8. Selesai
