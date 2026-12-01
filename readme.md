@@ -1,4 +1,5 @@
-# Cara Memindahkan Teh dan Kopi dari Masing Masing Gelas ke Gelas Lain
+# Algoritma
+## Algoritma Memindahkan Teh dan Kopi dari Masing Masing Gelas ke Gelas Lain
 
 1. Mulai
 2. Siapkan 2 gelas satu berisi teh dan satu berisi kopi.
@@ -7,3 +8,11 @@
 5. Tuangkan kopi dari gelas kedua ke gelas bekas teh.
 6. Tuangkan teh dari gelas kosong ke gelas bekas kopi.
 7. Selesai
+
+## Algoritma menentukan bilangan ganjil atau genap
+1. Mulai
+2. Tentukan bilangan yang akan diperiksa.
+3. Bagi bilangan tersebut dengan 2.
+4. Jika hasil bagi adalah bilangan bulat, maka bilangan tersebut adalah genap.
+5. Jika hasil bagi adalah bilangan desimal, maka bilangan tersebut adalah ganjil.
+6. Selesai
