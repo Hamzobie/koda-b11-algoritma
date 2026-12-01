@@ -97,5 +97,6 @@ ENDIF
 luas <- phi*r*r
 keliling <- 2*phi*r
 
-OUTPUT luas, keliling
+OUTPUT luas 
+OUTPUT keliling
 ```
