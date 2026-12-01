@@ -20,8 +20,8 @@
 ## Algoritma Menghitung luas dan keliling lingkaran
 1. Mulai
 2. Masukkan jari-jari lingkaran.
-3. Apabila jari-jari habis dibagi 7 maka nilai phi adalah 22/7 didalam rumus
-4. Apabila jari-jari tidak habis dibagi 7 maka nilai phi adalah 3,14 didalam rumus
+3. Apabila jari-jari modulus 7 hasilnya 0, maka nilai phi adalah 22/7 didalam rumus
+4. Apabila jari-jari tidak habis dibagi 7, maka nilai phi adalah 3,14 didalam rumus
 4. Hitung luas lingkaran dengan rumus phi dikali jari-jari kuadrat.
 5. Hitung keliling lingkaran dengan rumus 2 dikali phi dikali jari-jari.
 6. Tampilkan hasil luas lingkaran
