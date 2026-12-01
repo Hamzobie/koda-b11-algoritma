@@ -36,18 +36,13 @@ E--->F
 ### Algoritma Pseudocode
 ```
 DECLARE bilangan : INTEGER
-DECLARE modulus : INTEGER
-DECLARE jenisBilangan : STRING
 INPUT bilangan
 
-modulus <- bilangan MOD 2
-IF modulus = 0 THEN
-    jenisBilangan <- "Bilangan Genap"
+IF bilangan MOD 2 = 0 THEN
+    OUTPUT "Bilangan Genap"
 ELSE
-    jenisBilangan <- "Bilangan Ganjil"
+    OUTPUT "Bilangan Ganjil"
 ENDIF
-
-OUTPUT jenisBilangan
 
 ```
 ---
